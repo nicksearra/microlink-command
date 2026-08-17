@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "deploy": "set \"NODE_OPTIONS=--dns-result-order=ipv4first\" && npx wrangler pages deploy dist --project-name microlink-command --branch=main --commit-dirty=true",
-    "predeploy": "node tools/predeploy-guard.js"
+    "predeploy": "node tools/predeploy-guard.cjs"
   },
   "dependencies": {
     "react": "^19.2.0",

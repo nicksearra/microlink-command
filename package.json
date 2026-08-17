@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "set \"NODE_OPTIONS=--dns-result-order=ipv4first\" && npx wrangler pages deploy --project-name microlink-command --branch=main --commit-dirty=true",
+    "predeploy": "node tools/predeploy-guard.js"
   },
   "dependencies": {
     "react": "^19.2.0",
